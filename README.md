@@ -34,7 +34,7 @@ Follow these steps to run the project locally:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/rosa36-x/To-Do-List
+git clone https://github.com/rosa36-x/todo-react
 cd todo-react
 ```
 
@@ -71,7 +71,7 @@ Copy the local development URL (usually something like `http://localhost:5173`) 
 ## Project Structure
 
 ```
-todo-app/
+todo-react/
 ├── client/        # React frontend
 ├── server/        # Node.js + Express backend
 └── README.md
